@@ -370,7 +370,7 @@ jobs:
           cat gitops-image-replacer.json
 
       - name: Install gitops-image-replacer
-        run: pip install gitops-image-replacer==1.1.2
+        run: pip install gitops-image-replacer==1.1.4
 
       - name: Update image in GitOps repository
         env:
